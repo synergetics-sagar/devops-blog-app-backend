@@ -1,0 +1,28 @@
+{
+    "posts": [
+        {
+            "id": "1001",
+            "title": "Introducing the Jenkins Plugin of the Month",
+            "image": "https://www.jenkins.io/images/post-images/2026/03/plugin_of_the_month_march.png",
+            "article": "Each month, we will feature a Plugin of the Month. The goal is to showcase plugins that provide valuable functionality for Jenkins users, highlight the work of their maintainers, and help the community discover capabilities they may not yet know about. Sometimes the featured plugin will be widely used but underappreciated. Other times it may be a newer plugin that solves an interesting problem. In all cases, the focus is on highlighting contributions that strengthen the Jenkins ecosystem. If you maintain or use a plugin that deserves more visibility, we welcome suggestions for future editions."
+        },
+        {
+            "id": "1002",
+            "title": "Jenkins Contributor Summit: Officers View on the Present and Future",
+            "image": "https://www.jenkins.io/images/post-images/2026/03/contributor_summit_officers_view.jpg",
+            "article": "This post continues the recap of the Jenkins Contributor Summit held in Brussels alongside FOSDEM. If you missed the first overview of the event, you can read it here: Impressions from the Jenkins Contributor Summit in Brussels While the first post focused on the atmosphere and discussions during the summit, this article highlights one of the key sessions of the day: “The Present and the Future – The Jenkins Officer’s View.” During this session, Jenkins project officers shared updates about the current state of the ecosystem and the work being done to keep Jenkins evolving."
+        },
+        {
+            "id": "1003",
+            "title": "Jenkins Contributor Awards 2026 - Nominations are Open",
+            "image": "https://www.jenkins.io/images/post-images/2026/03/cdf_community_awards.png",
+            "article": "The Jenkins community thrives because of its contributors. Every day, maintainers, advocates, security researchers, and community members invest their time to improve Jenkins and support users around the world. The Jenkins Contributor Awards are our way of recognizing these efforts and celebrating the people who make the project stronger. For 2026, the Jenkins awards are being hosted by the Continuous Delivery Foundation (CDF) alongside the broader CDF Community Awards."
+        },
+        {
+            "id": "1004",
+            "title": "Impressions from Jenkins Contributor Summit in Brussels",
+            "image": "https://www.jenkins.io/images/post-images/2026/03/contributor_summit_room.jpg",
+            "article": "he Jenkins Contributor Summit in Brussels was a milestone for me. Not just because contributors from across Europe and also from the United States came together in one place. But because it was the first time I had the privilege of moderating the event. Thanks a lot to Stephane Merle for the time keeping and Bruno Verachten for the planning and organization support. Standing in front of a room full of long-time maintainers, officers, SIG leads, and community members is both humbling and inspiring. Many of us collaborate daily online, yet being physically in the same room changes the dynamic completely."
+        }
+    ]
+}
